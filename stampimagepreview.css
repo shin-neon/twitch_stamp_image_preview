@@ -1,0 +1,97 @@
+html, body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  width: 320px; /* ポップアップ幅を広く確保 */
+  box-sizing: border-box;
+}
+
+#drop-zone {
+  width: 160px;
+  height: 40px;
+  border: 2px dashed #9146FF;
+  border-radius: 6px;
+  margin: 0 auto 15px auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    font-size: 12px;
+  margin-bottom: 6px;
+  color: #9146FF;
+}
+
+#drop-zone.dragover {
+  background: rgba(145, 70, 255, 0.1);
+}
+
+#preview-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0px;
+  justify-items: center;
+      background: linear-gradient(to right, white 50%, black 50%);
+}
+
+.preview-set {
+  text-align: center;
+}
+
+.preview-set h2 {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #9146FF;
+}
+
+.preview {
+  border-radius: 6px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  box-shadow: 0 0 3px rgba(0,0,0,0.1);
+}
+
+.preview img {
+  position: relative;
+  z-index: 1;
+}
+
+.preview.light {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.preview.dark {
+  background-color: #0E0E10;
+  border: 1px solid #333;
+  padding: 8px;
+}
+
+.preview.small img {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #EEE;
+}
+
+.preview.large img {
+  width: 112px;
+  height: 112px;
+  border: 1px solid #EEE;
+}
+
+.preview.smalldark img {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #222;
+}
+
+.preview.largedark img {
+  width: 112px;
+  height: 112px;
+  border: 1px solid #222;
+}

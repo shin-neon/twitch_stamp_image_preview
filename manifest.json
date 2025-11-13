@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Stamp Image Preview",
+  "version": "1.0.1",
+  "description": "Twitchチャット用スタンプ素材の作成時、登録前にライト/ダークモードやサイズごとの見た目を確認できる補助ツール",
+  "action": {
+    "default_popup": "stampimagepreview.html",
+    "default_title": "Twitch Stamp Preview",
+        "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "permissions": []
+}

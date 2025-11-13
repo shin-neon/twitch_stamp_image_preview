@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Stamp Preview</title>
+  <link rel="stylesheet" href="stampimagepreview.css">
+</head>
+<body>
+  <div id="drop-zone">
+      <div>画像をドラッグ＆ドロップ</div>
+    <input type="file" id="file-input" accept="image/*" hidden>
+  </div>
+
+  <div id="preview-wrapper">
+    <div class="preview-set">
+      <h2>ライトモード（通常）</h2>
+      <div class="preview light small">
+        <img id="light-small1" src="assets/にゅ_party.gif" alt="stamp">
+        <img id="light-small2" src="assets/にゅ_party.gif" alt="stamp">
+        <img id="light-small3" src="assets/にゅ_party.gif" alt="stamp">
+      </div>
+    </div>
+
+    <div class="preview-set">
+      <h2>ダークモード（通常）</h2>
+      <div class="preview dark smalldark">
+        <img id="dark-small1" src="assets/にゅ_party.gif" alt="stamp">
+        <img id="dark-small2" src="assets/にゅ_party.gif" alt="stamp">
+        <img id="dark-small3" src="assets/にゅ_party.gif" alt="stamp">
+      </div>
+    </div>
+
+    <div class="preview-set">
+      <h2>ライトモード（巨大化）</h2>
+      <div class="preview light large">
+        <img id="light-large" src="assets/にゅ_party.gif" alt="stamp">
+      </div>
+    </div>
+
+    <div class="preview-set">
+      <h2>ダークモード（巨大化）</h2>
+      <div class="preview dark largedark">
+        <img id="dark-large" src="assets/にゅ_party.gif" alt="stamp">
+      </div>
+    </div>
+  </div>
+
+  <script src="stampimagepreview.js"></script>
+</body>
+</html>
